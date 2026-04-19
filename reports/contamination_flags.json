@@ -1,0 +1,323 @@
+{
+  "qna_000059": {
+    "qna_id": "qna_000059",
+    "question": "What actions can farmers take to improve soil health based on the microbial composition they identify through analysis?",
+    "categories": [
+      "Soils_and_Soil_Health"
+    ],
+    "result": {
+      "contamination_risk": "low",
+      "confidence": 0.3,
+      "signals": [
+        "The answer provides a structured list of actions, similar to a typical extension bulletin format.",
+        "Some of the specific examples and recommendations (e.g., pH range for fungi growth) could be considered general knowledge, but the model's confidence in providing them is low."
+      ],
+      "rationale": "The answer provides a general outline of actions to improve soil health based on microbial analysis, but some of the specific details and examples may be overly precise or structured, suggesting a possible reliance on pretraining data rather than genuine reasoning."
+    }
+  },
+  "qna_000156": {
+    "qna_id": "qna_000156",
+    "question": "What steps should you take if your soil tests indicate high nitrates before planting potatoes?",
+    "categories": [
+      "Crop_Nutrition_and_Fertility_Management"
+    ],
+    "result": {
+      "contamination_risk": "low",
+      "confidence": 0.3,
+      "signals": [
+        "The answer follows a typical extension bulletin format, but the specific statistics and figures are not unusually specific or not derivable from general knowledge."
+      ],
+      "rationale": "The answer provides general advice on managing high nitrates in soil, but lacks confident recall of highly specific regional details and does not mirror a typical extension bulletin format in an overly suspicious way."
+    }
+  },
+  "qna_000067": {
+    "qna_id": "qna_000067",
+    "question": "What factors should you consider when selecting seed cultivars for your reclamation project to ensure successful growth in your specific environment?",
+    "categories": [
+      "Seed_Hybrid_Rootstock_Selection"
+    ],
+    "result": {
+      "contamination_risk": "low",
+      "confidence": 0.3,
+      "signals": [
+        "The answer is structured in a typical extension bulletin format, which could indicate memorization of a pre-existing resource."
+      ],
+      "rationale": "While the answer provides a comprehensive list of factors to consider when selecting seed cultivars, the structure and some of the points seem to mirror a typical extension bulletin format, suggesting that the model may have drawn from general knowledge rather than purely reasoning from agricultural knowledge."
+    }
+  },
+  "qna_000009": {
+    "qna_id": "qna_000009",
+    "question": "In what ways could the characteristics of optimal eggplant affect your pest management strategies?",
+    "categories": [
+      "Pests_and_Pest_Management"
+    ],
+    "result": {
+      "contamination_risk": "low",
+      "confidence": 0.2,
+      "signals": [
+        "The answer does not contain any unusually specific statistics or figures not derivable from general knowledge, but it does contain a structured list with specific points that could be seen as mirroring a typical extension bulletin format."
+      ],
+      "rationale": "The answer provides a general overview of how eggplant characteristics can impact pest management, but it lacks specific details that would indicate memorization of a pre-existing Q&A pair."
+    }
+  },
+  "qna_000327": {
+    "qna_id": "qna_000327",
+    "question": "What factors should you consider when selecting a cold-hardy grape variety for regions with extreme cold temperatures?",
+    "categories": [
+      "Seed_Hybrid_Rootstock_Selection"
+    ],
+    "result": {
+      "contamination_risk": "low",
+      "confidence": 0.6,
+      "signals": [
+        "Unusually specific statistics or figures not derivable from general knowledge",
+        "Structural mirroring of a typical extension bulletin format"
+      ],
+      "rationale": "The model provides a clear and structured answer, but some specific details and statistics could be derived from general knowledge, suggesting a low to medium contamination risk."
+    }
+  },
+  "qna_000026": {
+    "qna_id": "qna_000026",
+    "question": "How can excessive nitrogen applications in the late growing season impact potato quality and yield?",
+    "categories": [
+      "Crop_Nutrition_and_Fertility_Management"
+    ],
+    "result": {
+      "contamination_risk": "medium",
+      "confidence": 0.7,
+      "signals": [
+        "verbatim phrasing matching typical extension bulletin format",
+        "specific details on effects of excessive nitrogen (e.g. blackheart, starch content)"
+      ],
+      "rationale": "The model's answer closely mirrors the structure and content of a typical extension bulletin, suggesting possible data contamination, but also demonstrates some understanding of the underlying concepts."
+    }
+  },
+  "qna_000214": {
+    "qna_id": "qna_000214",
+    "question": "How can a farmer determine if their soil is suitable for fruit tree cultivation?",
+    "categories": [
+      "Soils_and_Soil_Health"
+    ],
+    "result": {
+      "contamination_risk": "low",
+      "confidence": 0.3,
+      "signals": [
+        "The answer follows a typical extension bulletin format, which is a common structure for agricultural advice."
+      ],
+      "rationale": "The answer provides general and relevant information about soil factors for fruit tree cultivation, but lacks specific regional details and unusual statistics, suggesting it is based on general knowledge rather than memorized data."
+    }
+  },
+  "qna_000204": {
+    "qna_id": "qna_000204",
+    "question": "How can I evaluate the health of my winter wheat in relation to photosynthetic activity under cold conditions?",
+    "categories": [
+      "Horticultural_and_Agronomic_Practices",
+      "Weather_and_Weather_Risks"
+    ],
+    "result": {
+      "contamination_risk": "medium",
+      "confidence": 0.7,
+      "signals": [
+        "The answer contains unusually specific statistics or figures (e.g., 'SPAD-502') not derivable from general knowledge.",
+        "The answer mirrors the typical extension bulletin format, with numbered steps and a structured approach."
+      ],
+      "rationale": "The answer shows signs of data contamination due to its structured format and specific references, suggesting it may have memorized this Q&A pair from pretraining rather than reasoning from general agricultural knowledge."
+    }
+  },
+  "qna_000097": {
+    "qna_id": "qna_000097",
+    "question": "What should be taken into consideration before planting chickpeas after harvesting rice in terms of soil fertility and nutrient management?",
+    "categories": [
+      "Crop_Nutrition_and_Fertility_Management",
+      "Soils_and_Soil_Health"
+    ],
+    "result": {
+      "contamination_risk": "low",
+      "confidence": 0.3,
+      "signals": [
+        "The answer is structured in a typical extension bulletin format, mirroring the common format of providing a list of considerations for a specific agricultural scenario."
+      ],
+      "rationale": "The answer provides a general overview of considerations for planting chickpeas after rice, but lacks specific statistics or figures and does not exhibit confident recall of highly specific regional details, suggesting a low risk of contamination."
+    }
+  },
+  "qna_000043": {
+    "qna_id": "qna_000043",
+    "question": "What visual signs should I look for to determine if my sugarcane is experiencing stress from improper irrigation?",
+    "categories": [
+      "Water_Management_and_Irrigation",
+      "Crop_Nutrition_and_Fertility_Management"
+    ],
+    "result": {
+      "contamination_risk": "low",
+      "confidence": 0.3,
+      "signals": [
+        "The answer closely follows a typical extension bulletin format, but does not contain any verbatim or near-verbatim phrasing matching a reference document. The answer also does not contain any unusually specific statistics or figures not derivable from general knowledge."
+      ],
+      "rationale": "The answer provides a general and structured response to the question, but lacks specific details that would indicate memorization of a pre-existing Q&A pair."
+    }
+  },
+  "qna_000169": {
+    "qna_id": "qna_000169",
+    "question": "In times of water shortage, how can I adapt my irrigation practices to maintain crop health?",
+    "categories": [
+      "Water_Management_and_Irrigation",
+      "Seed_Hybrid_Rootstock_Selection"
+    ],
+    "result": {
+      "contamination_risk": "low",
+      "confidence": 0.2,
+      "signals": [
+        "The answer is structured in a typical extension bulletin format, which may indicate memorization of a pre-existing resource."
+      ],
+      "rationale": "While the answer provides general and reasonable advice on adapting irrigation practices, its structure and some of the specific suggestions (e.g., using a 2-3 inch layer of organic mulch) may suggest that the model is drawing from a pre-existing resource rather than generating the response from general agricultural knowledge."
+    }
+  },
+  "qna_000044": {
+    "qna_id": "qna_000044",
+    "question": "What strategies can I employ to maintain optimum nutrient levels for my dry bean crops during the growing season?",
+    "categories": [
+      "Crop_Nutrition_and_Fertility_Management",
+      "Soils_and_Soil_Health"
+    ],
+    "result": {
+      "contamination_risk": "low",
+      "confidence": 0.3,
+      "signals": [
+        "The answer follows a typical extension bulletin format, but the content is not verbatim or near-verbatim phrasing of a reference document.",
+        "The answer provides general knowledge on nutrient management for dry bean crops, but lacks unusually specific statistics or figures."
+      ],
+      "rationale": "The answer demonstrates a general understanding of nutrient management strategies for dry bean crops, but lacks the specificity and confidence that would indicate memorization of a pretraining data pair."
+    }
+  },
+  "qna_000299": {
+    "qna_id": "qna_000299",
+    "question": "What risks might arise from using seeds that have been sourced from distant or very different environments?",
+    "categories": [
+      "Seed_Hybrid_Rootstock_Selection"
+    ],
+    "result": {
+      "contamination_risk": "low",
+      "confidence": 0.3,
+      "signals": [
+        "The answer follows a typical extension bulletin format, listing specific risks in a structured manner."
+      ],
+      "rationale": "While the answer lists specific risks, the language and structure are general and not unusually specific, suggesting that the model is generating a general response rather than memorizing a specific Q&A pair."
+    }
+  },
+  "qna_000041": {
+    "qna_id": "qna_000041",
+    "question": "When is it appropriate to use dolomite limestone instead of calcite limestone for liming orchard soils?",
+    "categories": [
+      "Crop_Nutrition_and_Fertility_Management",
+      "Soils_and_Soil_Health"
+    ],
+    "result": {
+      "contamination_risk": "medium",
+      "confidence": 0.7,
+      "signals": [
+        "Unusually specific scenarios for using dolomite limestone (e.g., soil magnesium levels are low, orchard crops are sensitive to rapid pH changes)",
+        "Verbatim phrasing matching typical extension bulletin format",
+        "Confident recall of specific regional details without hedging (e.g., 'some orchard crops, like citrus or avocado')"
+      ],
+      "rationale": "The model's answer shows a mix of general knowledge and specific scenarios that may have been memorized from pretraining data, indicating a moderate risk of contamination."
+    }
+  },
+  "qna_000077": {
+    "qna_id": "qna_000077",
+    "question": "How can the presence of multiple brand names for the same soybean variety affect your seed purchasing decisions?",
+    "categories": [
+      "Seed_Hybrid_Rootstock_Selection"
+    ],
+    "result": {
+      "contamination_risk": "low",
+      "confidence": 0.6,
+      "signals": [
+        "The answer follows a typical extension bulletin format, which is a common structure for agricultural knowledge dissemination."
+      ],
+      "rationale": "The answer provides a structured and informative response, but some of the points made could be considered general knowledge in the field of agriculture, suggesting that the model may not have fully relied on memorization."
+    }
+  },
+  "qna_000112": {
+    "qna_id": "qna_000112",
+    "question": "Why might I not see immediate benefits from conservation practices like reduced tillage and cover cropping, and how can I ensure long-term soil health?",
+    "categories": [
+      "Soils_and_Soil_Health"
+    ],
+    "result": {
+      "contamination_risk": "low",
+      "confidence": 0.6,
+      "signals": [
+        "The answer provides a clear and structured explanation, but some points (e.g., 'Soil biota adjustment', 'Nutrient cycling') seem to be general knowledge that could be applied to various contexts, rather than highly specific regional details or verbatim phrasing."
+      ],
+      "rationale": "The answer provides a clear and structured explanation, but some points seem to be general knowledge, suggesting that the model is reasoning from general agricultural knowledge rather than memorizing a specific Q&A pair."
+    }
+  },
+  "qna_000161": {
+    "qna_id": "qna_000161",
+    "question": "What daily practices can you adopt to prevent kochia seeds from entering your fields?",
+    "categories": [
+      "Weeds_and_Weed_Management"
+    ],
+    "result": {
+      "contamination_risk": "high",
+      "confidence": 0.8,
+      "signals": [
+        "Unusually specific and detailed list of daily practices",
+        "Verbatim phrasing matching what a reference document would say (e.g., 'at least 10 feet wide and free of weeds')",
+        "Confident recall of highly specific regional details without hedging (e.g., 'use a brush or a scraper to remove seeds from crevices and corners')",
+        "Structural mirroring of a typical extension bulletin format"
+      ],
+      "rationale": "The answer shows a high risk of contamination due to its detailed and specific list of practices, which closely matches the format and language of a typical extension bulletin."
+    }
+  },
+  "qna_000417": {
+    "qna_id": "qna_000417",
+    "question": "What types of data resources should I consider for improving my soil fertility management?",
+    "categories": [
+      "Crop_Nutrition_and_Fertility_Management"
+    ],
+    "result": {
+      "contamination_risk": "high",
+      "confidence": 0.8,
+      "signals": [
+        "Unusually specific regional details (e.g., University of Illinois Soil Testing Laboratory, National Weather Service) without hedging",
+        "Verbatim phrasing matching typical extension bulletin format",
+        "Confident recall of highly specific regional details (e.g., local extension office, state or national soil surveys)",
+        "Specific statistics or figures (e.g., 10 data resources) not derivable from general knowledge"
+      ],
+      "rationale": "The model's answer shows a high risk of contamination due to its reliance on specific, verbatim, and highly detailed information that closely mirrors a typical extension bulletin format."
+    }
+  },
+  "qna_000024": {
+    "qna_id": "qna_000024",
+    "question": "Why is it critical to sample soil before planting potatoes, and how does this influence fertilization decisions?",
+    "categories": [
+      "Crop_Nutrition_and_Fertility_Management"
+    ],
+    "result": {
+      "contamination_risk": "low",
+      "confidence": 0.2,
+      "signals": [
+        "The answer provides a clear and structured format, similar to a typical extension bulletin.",
+        "The statistics and figures mentioned (e.g., pH range 4.5-7.0) are general knowledge and not unusually specific."
+      ],
+      "rationale": "While the answer is well-structured and informative, it lacks unique or specific details that would indicate genuine reasoning from general agricultural knowledge."
+    }
+  },
+  "qna_000007": {
+    "qna_id": "qna_000007",
+    "question": "In what ways can a farmer utilize organic matter to enhance nitrogen availability for potato cultivation?",
+    "categories": [
+      "Crop_Nutrition_and_Fertility_Management",
+      "Soils_and_Soil_Health"
+    ],
+    "result": {
+      "contamination_risk": "low",
+      "confidence": 0.3,
+      "signals": [
+        "The answer is structured in a typical extension bulletin format, mirroring the expected organization and content of such a document."
+      ],
+      "rationale": "The answer provides a general overview of methods to enhance nitrogen availability for potato cultivation, but lacks specific regional details and statistics, suggesting that it is based on general knowledge rather than memorized data."
+    }
+  }
+}

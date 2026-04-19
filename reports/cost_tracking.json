@@ -1,0 +1,36 @@
+{
+  "note": "Groq free tier \u2014 $0.00 actual cost",
+  "breakdown": {
+    "llama8b": {
+      "input_tokens": 1987,
+      "output_tokens": 8899,
+      "total_tokens": 10886,
+      "cost_usd": 0.0
+    },
+    "llama70b": {
+      "input_tokens": 1987,
+      "output_tokens": 7672,
+      "total_tokens": 9659,
+      "cost_usd": 0.0
+    },
+    "judge_llama8b": {
+      "input_tokens": 19696,
+      "output_tokens": 4708,
+      "total_tokens": 24404,
+      "cost_usd": 0.0
+    },
+    "judge_llama70b": {
+      "input_tokens": 18469,
+      "output_tokens": 4482,
+      "total_tokens": 22951,
+      "cost_usd": 0.0
+    },
+    "contamination": {
+      "input_tokens": 13966,
+      "output_tokens": 2227,
+      "total_tokens": 16193,
+      "cost_usd": 0.0
+    }
+  },
+  "total_estimated_usd": 0.0
+}

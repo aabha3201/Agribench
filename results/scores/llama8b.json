@@ -1,0 +1,673 @@
+{
+  "qna_000059": {
+    "qna_id": "qna_000059",
+    "categories": [
+      "Soils_and_Soil_Health"
+    ],
+    "judge_model": "llama-3.3-70b-versatile",
+    "scores": {
+      "accuracy": {
+        "score": 5,
+        "rationale": "The model answer provides factually correct information that aligns with the gold answer regarding improving soil health through microbial composition analysis."
+      },
+      "relevance": {
+        "score": 5,
+        "rationale": "The model answer directly addresses the question of improving soil health based on microbial composition analysis without going off-topic."
+      },
+      "completeness": {
+        "score": 5,
+        "rationale": "The model answer covers all key points present in the gold answer and provides additional actionable steps for improving soil health."
+      },
+      "conciseness": {
+        "score": 3,
+        "rationale": "The model answer is somewhat verbose, providing ten detailed steps, which, while informative, could be condensed for better readability."
+      },
+      "actionability": {
+        "score": 4,
+        "rationale": "The model answer provides concrete, executable steps with some specifics, but lacks precise details such as rates, thresholds, or timing for certain actions, which would enhance its actionability for farmers."
+      }
+    },
+    "usage": {
+      "input_tokens": 1059,
+      "output_tokens": 217,
+      "total_tokens": 1276
+    },
+    "cost_usd": 0.0
+  },
+  "qna_000156": {
+    "qna_id": "qna_000156",
+    "categories": [
+      "Crop_Nutrition_and_Fertility_Management"
+    ],
+    "judge_model": "llama-3.3-70b-versatile",
+    "scores": {
+      "accuracy": {
+        "score": 2,
+        "rationale": "The model answer contains several inaccurate or misleading statements, such as delaying planting to reduce nitrate uptake and using nitrate-reducing fertilizers, which are not supported by the gold answer."
+      },
+      "relevance": {
+        "score": 4,
+        "rationale": "The model answer addresses the specific question of managing high nitrates in soil before planting potatoes, but includes some tangential information, such as choosing a nitrate-tolerant variety."
+      },
+      "completeness": {
+        "score": 2,
+        "rationale": "The model answer does not cover the key point of subtracting existing nitrate-nitrogen levels from total nitrogen needs, which is a crucial step in managing high nitrates according to the gold answer."
+      },
+      "conciseness": {
+        "score": 2,
+        "rationale": "The model answer is overly verbose and includes eight separate steps, some of which are unnecessary or redundant, making it less concise than the gold answer."
+      },
+      "actionability": {
+        "score": 3,
+        "rationale": "The model answer provides some concrete, executable steps, such as reducing nitrogen application rates, but lacks specific guidance on key issues, such as how to calculate the optimal nitrogen application rate based on existing nitrate levels."
+      }
+    },
+    "usage": {
+      "input_tokens": 912,
+      "output_tokens": 276,
+      "total_tokens": 1188
+    },
+    "cost_usd": 0.0
+  },
+  "qna_000067": {
+    "qna_id": "qna_000067",
+    "categories": [
+      "Seed_Hybrid_Rootstock_Selection"
+    ],
+    "judge_model": "llama-3.3-70b-versatile",
+    "scores": {
+      "parse_error": true,
+      "raw": "{\n  \"accuracy\":      {\"score\": 5, \"rationale\": \"The model answer provides factually correct information that aligns with the gold answer and established agronomic principles.\"},\n  \"relevance\":     {\"score\": 5, \"rationale\": \"The model answer directly addresses the question of selecting seed cultivars for a reclamation project without going off-topic.\"},\n  \"completeness\":  {\"score\": 5, \"rationale\": \"The model answer covers all the key points present in the gold answer and includes additional relevant factors to consider for successful growth.\"},\n  \"conciseness\":   {\"score\": 3, \"rationale\": \"The model answer is somewhat verbose, providing a comprehensive list of factors but could be more concise while still being informative.\"},\n  \"actionability\": {\"score\": 4, \"rationale\": \"The model answer provides concrete and executable steps with specifics, such as considering heat tolerance, drought resistance, and soil type, but lacks precise thresholds or rates for implementation.\"]\n}"
+    },
+    "usage": {
+      "input_tokens": 1039,
+      "output_tokens": 211,
+      "total_tokens": 1250
+    },
+    "cost_usd": 0.0
+  },
+  "qna_000009": {
+    "qna_id": "qna_000009",
+    "categories": [
+      "Pests_and_Pest_Management"
+    ],
+    "judge_model": "llama-3.3-70b-versatile",
+    "scores": {
+      "accuracy": {
+        "score": 5,
+        "rationale": "The model answer provides factually correct information about how the characteristics of optimal eggplant can influence pest management strategies."
+      },
+      "relevance": {
+        "score": 5,
+        "rationale": "The model answer directly addresses the question and stays on topic, discussing the impact of eggplant characteristics on pest management."
+      },
+      "completeness": {
+        "score": 4,
+        "rationale": "The model answer covers several key points related to eggplant characteristics and pest management, but does not explicitly mention monitoring for early signs of pest infestations like the gold answer."
+      },
+      "conciseness": {
+        "score": 3,
+        "rationale": "The model answer is somewhat verbose, providing a list of seven points that, while relevant, could be condensed for greater brevity."
+      },
+      "actionability": {
+        "score": 4,
+        "rationale": "The model answer provides specific and actionable guidance on how to develop targeted pest management strategies based on eggplant characteristics, but does not include precise thresholds or application rates."
+      }
+    },
+    "usage": {
+      "input_tokens": 943,
+      "output_tokens": 228,
+      "total_tokens": 1171
+    },
+    "cost_usd": 0.0
+  },
+  "qna_000327": {
+    "qna_id": "qna_000327",
+    "categories": [
+      "Seed_Hybrid_Rootstock_Selection"
+    ],
+    "judge_model": "llama-3.3-70b-versatile",
+    "scores": {
+      "accuracy": {
+        "score": 5,
+        "rationale": "The model answer provides factually correct information about factors to consider when selecting a cold-hardy grape variety, aligning with established agronomic knowledge."
+      },
+      "relevance": {
+        "score": 5,
+        "rationale": "The model answer directly addresses the question about selecting cold-hardy grape varieties for regions with extreme cold temperatures, staying on topic throughout."
+      },
+      "completeness": {
+        "score": 5,
+        "rationale": "The model answer covers all key points present in the gold answer and provides additional relevant factors to consider, such as chill hours, vine vigor, and disease resistance."
+      },
+      "conciseness": {
+        "score": 4,
+        "rationale": "While the model answer is detailed and informative, it is somewhat lengthy and includes a list of specific grape varieties, which, although useful, contributes to its verbosity."
+      },
+      "actionability": {
+        "score": 5,
+        "rationale": "The model answer provides concrete, executable steps and specifics, such as considering chill hours, cold hardiness ratings, and consulting local experts, giving farmers actionable guidance for selecting cold-hardy grape varieties."
+      }
+    },
+    "usage": {
+      "input_tokens": 993,
+      "output_tokens": 247,
+      "total_tokens": 1240
+    },
+    "cost_usd": 0.0
+  },
+  "qna_000026": {
+    "qna_id": "qna_000026",
+    "categories": [
+      "Crop_Nutrition_and_Fertility_Management"
+    ],
+    "judge_model": "llama-3.3-70b-versatile",
+    "scores": {
+      "accuracy": {
+        "score": 5,
+        "rationale": "The model answer provides factually correct information about the effects of excessive nitrogen applications on potato quality and yield, aligning with the gold answer."
+      },
+      "relevance": {
+        "score": 5,
+        "rationale": "The model answer directly addresses the question about the impact of excessive nitrogen applications in the late growing season on potato quality and yield without going off-topic."
+      },
+      "completeness": {
+        "score": 4,
+        "rationale": "The model answer covers several key points related to the impact of excessive nitrogen on potato quality and yield, but does not explicitly mention delayed tuber maturity or skin set like the gold answer."
+      },
+      "conciseness": {
+        "score": 3,
+        "rationale": "The model answer is somewhat verbose, providing a list of six effects with detailed explanations, which, while informative, could be more concise."
+      },
+      "actionability": {
+        "score": 2,
+        "rationale": "The model answer provides general advice on managing nitrogen applications but lacks specific, actionable guidance, such as recommended nitrogen rates or thresholds for optimal potato production."
+      }
+    },
+    "usage": {
+      "input_tokens": 873,
+      "output_tokens": 239,
+      "total_tokens": 1112
+    },
+    "cost_usd": 0.0
+  },
+  "qna_000214": {
+    "qna_id": "qna_000214",
+    "categories": [
+      "Soils_and_Soil_Health"
+    ],
+    "judge_model": "llama-3.3-70b-versatile",
+    "scores": {
+      "accuracy": {
+        "score": 5,
+        "rationale": "The model answer provides factually correct information relative to the gold answer, covering key aspects of soil suitability for fruit tree cultivation."
+      },
+      "relevance": {
+        "score": 5,
+        "rationale": "The model answer directly addresses the question of determining soil suitability for fruit tree cultivation without going off-topic."
+      },
+      "completeness": {
+        "score": 5,
+        "rationale": "The model answer covers all the key points present in the gold answer, including soil texture, pH, drainage, and nutrient availability, and provides additional relevant information."
+      },
+      "conciseness": {
+        "score": 3,
+        "rationale": "The model answer is somewhat verbose, with multiple steps and factors to consider, which may make it less concise than the gold answer."
+      },
+      "actionability": {
+        "score": 4,
+        "rationale": "The model answer provides concrete, executable steps with specifics, such as conducting a soil test and evaluating soil texture, but lacks precise thresholds or rates for certain factors like fertilizer application."
+      }
+    },
+    "usage": {
+      "input_tokens": 994,
+      "output_tokens": 227,
+      "total_tokens": 1221
+    },
+    "cost_usd": 0.0
+  },
+  "qna_000204": {
+    "qna_id": "qna_000204",
+    "categories": [
+      "Horticultural_and_Agronomic_Practices",
+      "Weather_and_Weather_Risks"
+    ],
+    "judge_model": "llama-3.3-70b-versatile",
+    "scores": {
+      "accuracy": {
+        "score": 5,
+        "rationale": "The model answer provides factually correct information relative to the gold answer, covering key aspects of evaluating winter wheat health under cold conditions."
+      },
+      "relevance": {
+        "score": 5,
+        "rationale": "The model answer directly addresses the specific question about evaluating winter wheat health in relation to photosynthetic activity under cold conditions without going off-topic."
+      },
+      "completeness": {
+        "score": 5,
+        "rationale": "The model answer covers all the key points present in the gold answer and provides additional relevant information to ensure a comprehensive evaluation of winter wheat health."
+      },
+      "conciseness": {
+        "score": 3,
+        "rationale": "The model answer is somewhat verbose, providing a lengthy step-by-step guide with multiple points, some of which could be condensed for greater brevity."
+      },
+      "actionability": {
+        "score": 5,
+        "rationale": "The model answer gives farmers concrete, executable steps with specifics, such as using a chlorophyll meter or infrared thermometer, allowing for direct application of the advice in agricultural practice."
+      }
+    },
+    "usage": {
+      "input_tokens": 1059,
+      "output_tokens": 236,
+      "total_tokens": 1295
+    },
+    "cost_usd": 0.0
+  },
+  "qna_000097": {
+    "qna_id": "qna_000097",
+    "categories": [
+      "Crop_Nutrition_and_Fertility_Management",
+      "Soils_and_Soil_Health"
+    ],
+    "judge_model": "llama-3.3-70b-versatile",
+    "scores": {
+      "accuracy": {
+        "score": 5,
+        "rationale": "The model answer provides factually correct information relative to the gold answer, covering essential aspects of soil fertility and nutrient management for planting chickpeas after harvesting rice."
+      },
+      "relevance": {
+        "score": 5,
+        "rationale": "The model answer directly addresses the specific question without going off-topic, focusing on the key considerations for soil fertility and nutrient management."
+      },
+      "completeness": {
+        "score": 4,
+        "rationale": "The model answer covers most of the key points present in the gold answer, but does not explicitly mention the importance of organic matter enhancements like green manure or compost."
+      },
+      "conciseness": {
+        "score": 3,
+        "rationale": "The model answer is somewhat verbose, with eight distinct points that could be condensed into a more concise and straightforward response."
+      },
+      "actionability": {
+        "score": 4,
+        "rationale": "The model answer provides concrete, executable steps with some specifics, such as conducting soil tests and making necessary adjustments, but lacks detailed guidance on application rates or thresholds."
+      }
+    },
+    "usage": {
+      "input_tokens": 1084,
+      "output_tokens": 234,
+      "total_tokens": 1318
+    },
+    "cost_usd": 0.0
+  },
+  "qna_000043": {
+    "qna_id": "qna_000043",
+    "categories": [
+      "Water_Management_and_Irrigation",
+      "Crop_Nutrition_and_Fertility_Management"
+    ],
+    "judge_model": "llama-3.3-70b-versatile",
+    "scores": {
+      "accuracy": {
+        "score": 5,
+        "rationale": "The model answer provides factually correct information about visual signs of stress in sugarcane due to improper irrigation, aligning with the gold answer."
+      },
+      "relevance": {
+        "score": 5,
+        "rationale": "The model answer directly addresses the question about identifying stress signs in sugarcane due to irrigation issues, staying on topic."
+      },
+      "completeness": {
+        "score": 4,
+        "rationale": "The model answer covers most key points from the gold answer but introduces additional, relevant signs of stress, such as leaf rolling and soil crusting, without fully addressing the gold answer's mention of nutrient deficiencies and salt accumulation."
+      },
+      "conciseness": {
+        "score": 3,
+        "rationale": "The model answer is somewhat verbose, providing a list of eight points, which, while detailed and useful, could be more succinctly presented to improve readability and quick reference."
+      },
+      "actionability": {
+        "score": 4,
+        "rationale": "The model answer provides concrete, observable signs of stress that farmers can look for, but it does not offer specific thresholds, rates, or timing for corrective actions, which would enhance its actionability for farmers seeking precise guidance on irrigation management."
+      }
+    },
+    "usage": {
+      "input_tokens": 956,
+      "output_tokens": 267,
+      "total_tokens": 1223
+    },
+    "cost_usd": 0.0
+  },
+  "qna_000169": {
+    "qna_id": "qna_000169",
+    "categories": [
+      "Water_Management_and_Irrigation",
+      "Seed_Hybrid_Rootstock_Selection"
+    ],
+    "judge_model": "llama-3.3-70b-versatile",
+    "scores": {
+      "accuracy": {
+        "score": 5,
+        "rationale": "The model answer provides factually correct information that aligns with the gold answer, including deficit irrigation, mulching, and scheduling irrigation during off-peak hours."
+      },
+      "relevance": {
+        "score": 5,
+        "rationale": "The model answer directly addresses the question of adapting irrigation practices during water shortage, providing relevant strategies for maintaining crop health."
+      },
+      "completeness": {
+        "score": 5,
+        "rationale": "The model answer covers all key points from the gold answer and provides additional relevant strategies, such as using drip irrigation and rainwater harvesting."
+      },
+      "conciseness": {
+        "score": 3,
+        "rationale": "The model answer is somewhat verbose, providing 12 strategies, which, while comprehensive, could be condensed for easier reading and implementation."
+      },
+      "actionability": {
+        "score": 4,
+        "rationale": "The model answer provides concrete, executable steps, such as applying a 2-3 inch layer of organic mulch and watering during cooler parts of the day, but lacks specific thresholds and rates for some strategies."
+      }
+    },
+    "usage": {
+      "input_tokens": 1007,
+      "output_tokens": 239,
+      "total_tokens": 1246
+    },
+    "cost_usd": 0.0
+  },
+  "qna_000044": {
+    "qna_id": "qna_000044",
+    "categories": [
+      "Crop_Nutrition_and_Fertility_Management",
+      "Soils_and_Soil_Health"
+    ],
+    "judge_model": "llama-3.3-70b-versatile",
+    "scores": {
+      "accuracy": {
+        "score": 5,
+        "rationale": "The model answer provides factually correct information that aligns with the gold answer, covering essential nutrient management strategies for dry bean crops."
+      },
+      "relevance": {
+        "score": 5,
+        "rationale": "The model answer directly addresses the question of maintaining optimum nutrient levels for dry bean crops without introducing off-topic information."
+      },
+      "completeness": {
+        "score": 5,
+        "rationale": "The model answer covers all key points from the gold answer and expands on them with additional relevant strategies for nutrient management."
+      },
+      "conciseness": {
+        "score": 3,
+        "rationale": "While the model answer is comprehensive, it is somewhat verbose and includes multiple points that, although relevant, contribute to its length and reduce its conciseness."
+      },
+      "actionability": {
+        "score": 4,
+        "rationale": "The model answer provides concrete, executable steps and specifics for managing nutrients, such as the timing of fertilizer applications, but lacks precise quantitative guidance like specific rates or thresholds."
+      }
+    },
+    "usage": {
+      "input_tokens": 1044,
+      "output_tokens": 224,
+      "total_tokens": 1268
+    },
+    "cost_usd": 0.0
+  },
+  "qna_000299": {
+    "qna_id": "qna_000299",
+    "categories": [
+      "Seed_Hybrid_Rootstock_Selection"
+    ],
+    "judge_model": "llama-3.3-70b-versatile",
+    "scores": {
+      "accuracy": {
+        "score": 5,
+        "rationale": "The model answer provides factually correct information that aligns with the gold answer, accurately identifying potential risks of using seeds from distant environments."
+      },
+      "relevance": {
+        "score": 5,
+        "rationale": "The model answer directly addresses the question, staying on topic and discussing the specific risks associated with using seeds from distant or very different environments."
+      },
+      "completeness": {
+        "score": 5,
+        "rationale": "The model answer covers all the key points present in the gold answer and expands on them, providing a comprehensive overview of the potential risks and considerations."
+      },
+      "conciseness": {
+        "score": 3,
+        "rationale": "The model answer is somewhat verbose, listing eight potential risks and providing detailed explanations, which, while informative, could be condensed for greater brevity."
+      },
+      "actionability": {
+        "score": 2,
+        "rationale": "The model answer provides general advice on evaluating seed suitability but lacks specific, concrete steps or actionable recommendations that farmers can directly apply to their operations."
+      }
+    },
+    "usage": {
+      "input_tokens": 923,
+      "output_tokens": 230,
+      "total_tokens": 1153
+    },
+    "cost_usd": 0.0
+  },
+  "qna_000041": {
+    "qna_id": "qna_000041",
+    "categories": [
+      "Crop_Nutrition_and_Fertility_Management",
+      "Soils_and_Soil_Health"
+    ],
+    "judge_model": "llama-3.3-70b-versatile",
+    "scores": {
+      "parse_error": true,
+      "raw": "{\n  \"accuracy\":      {\"score\": 5, \"rationale\": \"The model answer accurately reflects the conditions under which dolomite limestone is preferred over calcite limestone, including low magnesium levels and the need for a balanced liming effect.\"},\n  \"relevance\":     {\"score\": 5, \"rationale\": \"The model answer directly addresses the question of when to use dolomite limestone instead of calcite limestone for liming orchard soils without introducing off-topic information.\"},\n  \"completeness\":  {\"score\": 5, \"rationale\": \"The model answer covers all key points present in the gold answer, including the importance of assessing soil magnesium levels and avoiding excessive magnesium.\"},\n  \"conciseness\":   {\"score\": 3, \"rationale\": \"The model answer is somewhat verbose, providing multiple scenarios and considerations that, while relevant, could be condensed for greater clarity and brevity.\"},\n  \"actionability\": {\"score\": 4, \"rationale\": \"The model answer provides concrete guidance on when to choose dolomite limestone, including specific conditions like low magnesium levels, but lacks specific thresholds or application rates for a perfect score.\"]\n}"
+    },
+    "usage": {
+      "input_tokens": 862,
+      "output_tokens": 240,
+      "total_tokens": 1102
+    },
+    "cost_usd": 0.0
+  },
+  "qna_000077": {
+    "qna_id": "qna_000077",
+    "categories": [
+      "Seed_Hybrid_Rootstock_Selection"
+    ],
+    "judge_model": "llama-3.3-70b-versatile",
+    "scores": {
+      "accuracy": {
+        "score": 5,
+        "rationale": "The model answer provides factually correct information relative to the gold answer, addressing the impact of multiple brand names on seed purchasing decisions."
+      },
+      "relevance": {
+        "score": 5,
+        "rationale": "The model answer directly addresses the specific question without going off-topic, providing relevant considerations for farmers."
+      },
+      "completeness": {
+        "score": 4,
+        "rationale": "The model answer covers most key points, but does not explicitly mention the potential for yield impact due to brand recognition rather than variety understanding as mentioned in the gold answer."
+      },
+      "conciseness": {
+        "score": 3,
+        "rationale": "The model answer is somewhat verbose, with multiple points and considerations that, while relevant, could be more succinctly presented."
+      },
+      "actionability": {
+        "score": 5,
+        "rationale": "The model answer provides concrete, executable steps with specifics, such as researching seed companies, consulting with local agronomists, and carefully reviewing seed labels."
+      }
+    },
+    "usage": {
+      "input_tokens": 965,
+      "output_tokens": 221,
+      "total_tokens": 1186
+    },
+    "cost_usd": 0.0
+  },
+  "qna_000112": {
+    "qna_id": "qna_000112",
+    "categories": [
+      "Soils_and_Soil_Health"
+    ],
+    "judge_model": "llama-3.3-70b-versatile",
+    "scores": {
+      "accuracy": {
+        "score": 5,
+        "rationale": "The model answer provides factually correct information relative to the gold answer, accurately explaining the reasons for delayed benefits and strategies for ensuring long-term soil health."
+      },
+      "relevance": {
+        "score": 5,
+        "rationale": "The model answer directly addresses the specific question, staying on-topic and providing relevant information without unnecessary tangents."
+      },
+      "completeness": {
+        "score": 5,
+        "rationale": "The model answer covers all the key points present in the gold answer, including the importance of patience, soil testing, and integrated management strategies."
+      },
+      "conciseness": {
+        "score": 3,
+        "rationale": "The model answer is somewhat verbose, with some points, such as the list of strategies, being presented in a clear but lengthy manner that could be condensed for better readability."
+      },
+      "actionability": {
+        "score": 4,
+        "rationale": "The model answer provides concrete, executable steps with some specifics, such as choosing crop species and implementing integrated pest management, but lacks precise details like application rates or thresholds."
+      }
+    },
+    "usage": {
+      "input_tokens": 1097,
+      "output_tokens": 235,
+      "total_tokens": 1332
+    },
+    "cost_usd": 0.0
+  },
+  "qna_000161": {
+    "qna_id": "qna_000161",
+    "categories": [
+      "Weeds_and_Weed_Management"
+    ],
+    "judge_model": "llama-3.3-70b-versatile",
+    "scores": {
+      "accuracy": {
+        "score": 5,
+        "rationale": "The model answer provides factually correct information that aligns with the gold answer, including cleaning equipment and vehicles, inspecting and maintaining fence lines and roadsides, and monitoring for weeds."
+      },
+      "relevance": {
+        "score": 5,
+        "rationale": "The model answer directly addresses the question of preventing kochia seeds from entering fields without going off-topic or introducing unrelated information."
+      },
+      "completeness": {
+        "score": 4,
+        "rationale": "The model answer covers most key points from the gold answer, but does not explicitly mention storage areas and stack yards as potential sources of kochia seeds."
+      },
+      "conciseness": {
+        "score": 3,
+        "rationale": "The model answer is somewhat verbose, with 10 detailed points that, while useful, could be condensed into a more concise and easily digestible format."
+      },
+      "actionability": {
+        "score": 5,
+        "rationale": "The model answer provides concrete, executable steps with specifics, such as using a seed trap, inspecting clothing and personal gear, and establishing a weed-free buffer zone, making it highly actionable for farmers."
+      }
+    },
+    "usage": {
+      "input_tokens": 993,
+      "output_tokens": 252,
+      "total_tokens": 1245
+    },
+    "cost_usd": 0.0
+  },
+  "qna_000417": {
+    "qna_id": "qna_000417",
+    "categories": [
+      "Crop_Nutrition_and_Fertility_Management"
+    ],
+    "judge_model": "llama-3.3-70b-versatile",
+    "scores": {
+      "accuracy": {
+        "score": 5,
+        "rationale": "The model answer provides factually correct information about various data resources for improving soil fertility management."
+      },
+      "relevance": {
+        "score": 5,
+        "rationale": "The model answer directly addresses the question and provides relevant data resources for soil fertility management without going off-topic."
+      },
+      "completeness": {
+        "score": 4,
+        "rationale": "The model answer covers a wide range of data resources, but does not explicitly mention peer-reviewed journal articles, theses, or dissertations as mentioned in the gold answer."
+      },
+      "conciseness": {
+        "score": 3,
+        "rationale": "The model answer is somewhat verbose, providing a lengthy list of data resources with brief descriptions, which could be condensed for better readability."
+      },
+      "actionability": {
+        "score": 4,
+        "rationale": "The model answer provides concrete examples of data resources and tools, but lacks specific guidance on how to use the data to make informed decisions about soil fertility management."
+      }
+    },
+    "usage": {
+      "input_tokens": 973,
+      "output_tokens": 219,
+      "total_tokens": 1192
+    },
+    "cost_usd": 0.0
+  },
+  "qna_000024": {
+    "qna_id": "qna_000024",
+    "categories": [
+      "Crop_Nutrition_and_Fertility_Management"
+    ],
+    "judge_model": "llama-3.3-70b-versatile",
+    "scores": {
+      "accuracy": {
+        "score": 5,
+        "rationale": "The model answer provides factually correct information about the importance of soil sampling for potato cultivation and its influence on fertilization decisions."
+      },
+      "relevance": {
+        "score": 5,
+        "rationale": "The model answer directly addresses the question of why soil sampling is critical before planting potatoes and how it affects fertilization decisions."
+      },
+      "completeness": {
+        "score": 5,
+        "rationale": "The model answer covers all key points present in the gold answer, including the importance of understanding nutrient availability and avoiding under-fertilization or over-fertilization."
+      },
+      "conciseness": {
+        "score": 3,
+        "rationale": "The model answer is somewhat verbose, with multiple points and subpoints that, while relevant, make the answer longer than necessary."
+      },
+      "actionability": {
+        "score": 4,
+        "rationale": "The model answer provides concrete guidance on how to use soil sampling results to inform fertilization decisions, but lacks specific thresholds or rates, such as exact fertilizer application rates or nutrient levels."
+      }
+    },
+    "usage": {
+      "input_tokens": 934,
+      "output_tokens": 231,
+      "total_tokens": 1165
+    },
+    "cost_usd": 0.0
+  },
+  "qna_000007": {
+    "qna_id": "qna_000007",
+    "categories": [
+      "Crop_Nutrition_and_Fertility_Management",
+      "Soils_and_Soil_Health"
+    ],
+    "judge_model": "llama-3.3-70b-versatile",
+    "scores": {
+      "accuracy": {
+        "score": 5,
+        "rationale": "The model answer provides factually correct information about utilizing organic matter to enhance nitrogen availability for potato cultivation, aligning with the gold answer."
+      },
+      "relevance": {
+        "score": 5,
+        "rationale": "The model answer directly addresses the question without diverting into unrelated topics, maintaining focus on the use of organic matter for nitrogen availability in potato cultivation."
+      },
+      "completeness": {
+        "score": 5,
+        "rationale": "The model answer covers all key points present in the gold answer and expands on them with additional relevant methods, ensuring a comprehensive approach to the topic."
+      },
+      "conciseness": {
+        "score": 3,
+        "rationale": "While the model answer is detailed and informative, it is somewhat verbose and could be more concise without sacrificing essential information or clarity."
+      },
+      "actionability": {
+        "score": 4,
+        "rationale": "The model answer provides concrete, executable steps for farmers, such as incorporating compost or manure, but lacks specific details like application rates or timing that would further enhance its actionability."
+      }
+    },
+    "usage": {
+      "input_tokens": 986,
+      "output_tokens": 235,
+      "total_tokens": 1221
+    },
+    "cost_usd": 0.0
+  }
+}
